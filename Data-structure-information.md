@@ -1,6 +1,6 @@
-# Data structure information
 In this project we made few main class each one represent other struct or having other goal. 
 The main class:  
+  
  * Fruits (Interface) - this interface in his implements represents the hitchhiker in our game. 
 The fruit struct composed from : graph, edge_data, int type, int value, point 3D, int dest, int src.   
 The main functions in fruits interface are : 
