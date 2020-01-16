@@ -3,8 +3,8 @@ The main class:
   
  * Fruits (Interface) - this interface in his implements represents the hitchhiker in our game. 
 The fruit struct composed from : graph, edge_data, int type, int value, point 3D, int dest, int src.   
-The main functions in fruits interface are :   
-1.'init'- init from a json file the fruits .
+The main functions in fruits interface are :       
+1. 'init'- init from a json file the fruits .  
 2. 'findfruitplace' - gets graph and fruit and set the dest src and edge .  
   
 For more information on the struct fruit go to section 'code' .
