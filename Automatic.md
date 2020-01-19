@@ -1,4 +1,4 @@
-This class include all the algorithms for the manual game , we used one field in this class MyGameGUI the field is MyGameGUI. the object MyGameGUI will let as use all the funcion and field that we create in the MyGameGUI. 
+This class include all the algorithms for the automatic game , we used one field in this class MyGameGUI the field is MyGameGUI. the object MyGameGUI will let as use all the funcion and field that we create in the MyGameGUI. 
 
 ### This class include the function : 
 * constructor 
