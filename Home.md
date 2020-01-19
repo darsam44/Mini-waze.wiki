@@ -7,6 +7,8 @@ In every game the user will ask which scenario he wants to play. There are 24 sc
   
 To more in formation please enter the matching section in the right menu .
 ***
+* Our Results :   
+![results](https://user-images.githubusercontent.com/57361588/72687675-eff7e800-3b08-11ea-88ad-bca390bc2570.jpeg)
 
 * The open window :  
 <img width="500" alt="openwindo" src="https://user-images.githubusercontent.com/57361588/72565316-46bbb280-38ba-11ea-888e-fb79d7daabd8.PNG">
