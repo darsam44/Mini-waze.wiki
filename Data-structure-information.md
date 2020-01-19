@@ -20,7 +20,15 @@ For more information on the struct robot go to section 'code' .
    
 * KML_Logger - this class made the transition for KML file so we will able to see the game in 'Google Earth' .  
   
-* MyGameGui - this class will draw the game , this class is using the StdDrawGame library to draw the game.   
+* MyGameGui - this class will draw the game , this class is using the StdDrawGame library to draw the game.     
+
+* Automatic- this class include all the function that help as build the automatic game.
+
+* Manual- this class include all the function that help as build the manual game.   
+ 
+### for more information please go to the match section to the right. 
+
+
   
 
 
