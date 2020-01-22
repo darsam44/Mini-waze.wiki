@@ -3,8 +3,7 @@ In this project we made a game service, in the game there is 2 position:
 * Manual game  
 * Automatic game   
     
-In every game the user will ask which scenario he wants to play. There are 24 scenarios each scenario is build according to the information we get form the server. In each scenario there a different number of cars and a different number of  hitchhiker . The goal of the user is to get the largest amount of score during the game. Each game last 30 or 60 sec . The points in the graph represent a landmarks on map of Ariel. You can see the game in real time on 'Google Earth' API, by the kml file.   
-  
+In every game the user will ask which scenario he wants to play. There are 24 scenarios each scenario is build according to the information we get form the server. In each scenario there a different number of cars and a different number of  hitchhiker . The goal of the user is to get the largest amount of score during the game. Each game last 30 or 60 sec . The points in the graph represent a landmarks on map of Ariel. You can see the game in real time on 'Google Earth' API, by the kml file. In each game there is a option to get info of the results (level in the game, place in class and more).
 To more in formation please enter the matching section in the right menu .
 ***
 * Our Results :   
